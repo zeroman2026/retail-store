@@ -53,5 +53,6 @@ class DiscountControllerTest(@Autowired
                 .contentType(MediaType.APPLICATION_JSON))
                 .andExpect(MockMvcResultMatchers.status().isOk)
                 .andExpect(MockMvcResultMatchers.content().string("{\"netPayableAmount\":450.0}"))
+                
     }
 }

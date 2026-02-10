@@ -9,5 +9,4 @@ class RetailStoreApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }
